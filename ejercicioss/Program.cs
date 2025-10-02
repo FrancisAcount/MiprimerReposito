@@ -40,7 +40,7 @@ namespace ordenarNumeros
                         min = j;
                     }
                 }
-
+// aqui ponemos comentarios para el ejemplo del git hub por favor no se rian xd jajaja...
                 // intercambia si encontramos un minimo 
                 if (min != i)
                 {
