@@ -1,0 +1,14 @@
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\bin\Debug\net8.0\ejercicioss.exe
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\bin\Debug\net8.0\ejercicioss.deps.json
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\bin\Debug\net8.0\ejercicioss.runtimeconfig.json
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\bin\Debug\net8.0\ejercicioss.dll
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\bin\Debug\net8.0\ejercicioss.pdb
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\obj\Debug\net8.0\ejercicioss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\obj\Debug\net8.0\ejercicioss.AssemblyInfoInputs.cache
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\obj\Debug\net8.0\ejercicioss.AssemblyInfo.cs
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\obj\Debug\net8.0\ejercicioss.csproj.CoreCompileInputs.cache
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\obj\Debug\net8.0\ejercicioss.dll
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\obj\Debug\net8.0\refint\ejercicioss.dll
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\obj\Debug\net8.0\ejercicioss.pdb
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\obj\Debug\net8.0\ejercicioss.genruntimeconfig.cache
+C:\Users\FRANZ\Desktop\tecnologia\ejercicioss\obj\Debug\net8.0\ref\ejercicioss.dll

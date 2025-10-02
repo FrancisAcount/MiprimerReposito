@@ -1,0 +1,55 @@
+﻿
+using System; // Importar el namespace System, que contiene clases como Console
+
+namespace ordenarNumeros
+{ // Nombre del namespace (opcional)
+
+    class Program
+    { // Nombre de la clase (opcional)
+
+        static void Main(string[] args)
+        { // El método Main
+
+            // Código que se ejecutará al inicio del programa
+            int[] arr = { 5,4,9,8,2,6,4,7,5,9 };
+
+            SelectionSort(arr);
+
+            for (int i = 0; i < arr.Length; i++)
+            {
+                Console.WriteLine(arr[i] + "");
+            }
+
+        
+            // Se pueden agregar más instrucciones aquí
+
+        }
+
+
+
+        public static void SelectionSort(int[] arr)
+        {
+            int n = arr.Length;
+            for (int i = 0; i < n - 1; i++)
+            {
+                int min = i;
+                for (int j = i + 1; j < n; j++)
+                {
+                    if (arr[j] < arr[min])
+                    {
+                        min = j;
+                    }
+                }
+
+                // intercambia si encontramos un minimo
+                if (min != i)
+                {
+                    int temp = arr[i];
+                    arr[i] = arr[min];
+                    arr[min] = temp;
+                }
+            }
+        }
+
+    }
+}
