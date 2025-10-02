@@ -5,7 +5,7 @@ namespace ordenarNumeros
 { // Nombre del namespace (opcional)
 
     class Program
-    { // Nombre de la clase (opcional)
+    { // Nombre de la clase (opcional) podemos poner otro nombre 
 
         static void Main(string[] args)
         { // El método Main este es un metodo main muy importante para que funcione ele ejercicio
@@ -41,7 +41,7 @@ namespace ordenarNumeros
                     }
                 }
 
-                // intercambia si encontramos un minimo
+                // intercambia si encontramos un minimo 
                 if (min != i)
                 {
                     int temp = arr[i];
