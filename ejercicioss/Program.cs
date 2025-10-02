@@ -8,7 +8,7 @@ namespace ordenarNumeros
     { // Nombre de la clase (opcional)
 
         static void Main(string[] args)
-        { // El método Main
+        { // El método Main este es un metodo main muy importante para que funcione ele ejercicio
 
             // Código que se ejecutará al inicio del programa
             int[] arr = { 5,4,9,8,2,6,4,7,5,9 };
